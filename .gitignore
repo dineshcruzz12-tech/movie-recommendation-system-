@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Editors / OS
+.idea/
+.DS_Store
+Thumbs.db
+
+# Dataset (downloaded by scripts/download_data.py - do not commit)
+data/*
+!data/.gitkeep
+
+# Generated outputs
+artifacts/*
+!artifacts/.gitkeep
+
+# Env files
+.env

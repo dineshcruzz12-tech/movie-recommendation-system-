@@ -1,0 +1,28 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "1. Run evaluation (RMSE / Precision@K)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_evaluation.py",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "2. FastAPI backend",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": ["api.main:app", "--reload"],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "3. Streamlit UI",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "streamlit",
+      "args": ["run", "app/streamlit_app.py"],
+      "console": "integratedTerminal"
+    }
+  ]
+}
